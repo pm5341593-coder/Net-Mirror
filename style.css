@@ -1,0 +1,80 @@
+
+body{
+    background-color: rgb(24, 23, 23);
+    color: rgb(233, 230, 230);
+}
+header{
+    position: relative;
+    background-color: rgb(12, 12, 12);
+}
+h2{
+    padding:0px;
+    margin:0px;
+    color:red;
+    padding-left: 10px;
+    position: relative;
+    top:10px;
+}
+h3{
+    padding-left: 20px;
+
+}
+.batch{
+    margin-top: 20px;
+}
+nav{
+    display: flex;
+    column-gap: 30px;
+    position:absolute;
+    left:750px;
+    bottom:3px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#container1{
+    display: flex;
+    column-gap: 10px;
+    padding-left: 20px;
+    flex-direction: row;
+}
+.flexitem{
+    background-color: rgb(61, 60, 60);
+    width:130px;
+    height:160px;
+    border-radius: 6px;
+}
+#container2{
+    display:flex;
+    flex-direction: row;
+    column-gap: 10px;
+    padding-left: 20px;
+}
+.properties{
+    background-color: rgb(61, 60, 60);
+    width:130px;
+    height:160px;
+    border-radius:6px;
+}
+#search{
+    width:470px;
+    height:25px;
+    background-color: white;
+    border-radius: 40px;
+    position: relative;
+    left:250px;
+    bottom:15px;
+    padding-left: 8px;
+    padding-bottom: 1px;
+    padding-top: 5px;
+
+    
+}
+#search input{
+    border:none;
+    outline:none;
+
+}
+
+
